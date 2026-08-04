@@ -1151,3 +1151,42 @@ p {
     animation: none !important;
   }
 }
+
+/* —— Print styles —— */
+
+@media print {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .site-header {
+    position: static;
+  }
+
+  .hero__image {
+    animation: none !important;
+  }
+
+  .hero__eyebrow,
+  .hero__title,
+  .hero__tagline,
+  .hero .button,
+  .offerings__title,
+  .offerings__rule,
+  .offerings__lede,
+  .card,
+  .newsletter__title,
+  .newsletter__text,
+  .newsletter__form,
+  .site-footer__brand,
+  .site-footer__columns {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .offerings__rule {
+    width: 5rem !important;
+  }
+}
+
