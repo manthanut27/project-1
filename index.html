@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kessho Coffee | Specialty Roasters</title>
+  <meta name="description" content="Kessho Coffee — a fictional specialty coffee roastery. Small-batch beans roasted with intention.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="#home">Kessho Coffee</a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link nav__link--active" href="#home">Home</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#menu">Menu</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#about">About</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </nav>
+      <a class="site-header__cart" href="#menu" aria-label="Shop beans">
+        <svg class="site-header__cart-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path fill="currentColor" d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14h9.5c.7 0 1.3-.4 1.5-1.1l2.4-6.5A1 1 0 0 0 19.7 5H6.2L5.3 2.6A1 1 0 0 0 4.4 2H2v2h1.6l3.6 9.6-.9 1.8c-.4.8.2 1.6 1.1 1.6H19v-2H7.9l.6-1.2z"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main class="main" id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img
+          class="hero__image"
+          src="images/hero.jpg"
+          alt="Three people holding coffee cups with latte art over a wooden cafe table"
+          width="1024"
+          height="683"
+        >
+      </div>
+      <div class="hero__content">
+        <p class="hero__eyebrow">Specialty Roasters</p>
+        <h1 class="hero__title" id="hero-title">Roasted with Intention</h1>
+        <p class="hero__tagline">Small-batch specialty coffee from our roastery to your cup.</p>
+        <a class="button button--primary" href="#menu">Shop Beans</a>
+      </div>
+    </section>
+
+    <section class="offerings" id="menu" aria-labelledby="offerings-title">
+      <div class="offerings__inner">
+        <div class="offerings__intro">
+          <div class="offerings__heading-block">
+            <h2 class="offerings__title" id="offerings-title">From Bean to Cup</h2>
+            <div class="offerings__rule" aria-hidden="true"></div>
+          </div>
+          <p class="offerings__lede">
+            Our commitment is to transparency and the preservation of each region's unique flavor profile.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="card__media">
+              <img
+                class="card__image"
+                src="images/yirgacheffe.jpg"
+                alt="Overhead view of freshly roasted dark coffee beans filling the frame"
+                width="1024"
+                height="683"
+              >
+            </div>
+            <div class="card__tags">
+              <span class="card__tag">Ethiopia</span>
+              <span class="card__tag">Light Roast</span>
+            </div>
+            <h3 class="card__title">Yirgacheffe Reserve</h3>
+            <p class="card__text">Highland Ethiopian cherries, washed process, with delicate jasmine and bergamot notes.</p>
+            <a class="card__link" href="#menu">Explore Profile <span class="card__link-arrow" aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img
+                class="card__image"
+                src="images/pour-over.jpg"
+                alt="Barista pouring hot water from a copper gooseneck kettle into a pour-over coffee filter"
+                width="1024"
+                height="683"
+              >
+            </div>
+            <p class="card__kicker">The Technique</p>
+            <h3 class="card__title">The Pour-Over Ritual</h3>
+            <p class="card__text">Slow bloom, 1:16 ratio, and why clarity in the cup matters more than heavy crema for specialty lots.</p>
+            <a class="card__link" href="#about">Read Guide <span class="card__link-arrow" aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card card--featured">
+            <p class="card__kicker card__kicker--on-dark">Subscription</p>
+            <h3 class="card__title card__title--on-dark">Roaster's Monthly</h3>
+            <p class="card__text card__text--on-dark">Three curated bags a month, roast date stamped, pause anytime. Never run out of excellence.</p>
+            <ul class="card__perks">
+              <li class="card__perk">Free Priority Shipping</li>
+              <li class="card__perk">Early Origin Access</li>
+            </ul>
+            <a class="button button--primary button--block" href="#contact">Subscribe Now</a>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img
+                class="card__image"
+                src="images/huila.jpg"
+                alt="White espresso cup and saucer on a glass table with soft bokeh background"
+                width="1024"
+                height="683"
+              >
+            </div>
+            <div class="card__tags">
+              <span class="card__tag">Colombia</span>
+              <span class="card__tag">Medium Roast</span>
+            </div>
+            <h3 class="card__title">Huila Honey Process</h3>
+            <p class="card__text">Colombian honey-process lot with a rich caramel body and a vibrant stone fruit finish.</p>
+            <a class="card__link" href="#menu">Shop This Lot <span class="card__link-arrow" aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" id="about" aria-labelledby="newsletter-title">
+      <div class="newsletter__inner">
+        <h2 class="newsletter__title" id="newsletter-title">The Coffee Letter</h2>
+        <p class="newsletter__text">
+          Stories of origin, brewing science, and exclusive roasts delivered once a week. No spam, just intention.
+        </p>
+        <form class="newsletter__form" action="#" method="get">
+          <div class="newsletter__field">
+            <label class="newsletter__label" for="newsletter-email">Email address</label>
+            <input
+              class="newsletter__input"
+              id="newsletter-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              placeholder="Your email address"
+            >
+          </div>
+          <button class="button button--espresso" type="submit">Join</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <p class="site-footer__logo">Kessho Coffee</p>
+        <p class="site-footer__blurb">
+          We are specialty roasters dedicated to the pursuit of coffee in its purest form. Each roast is an exploration of time, temperature, and origin.
+        </p>
+        <p class="site-footer__copy">© 2026 Kessho Coffee. Specialty Roasters. Practice portfolio project — not a real business.</p>
+      </div>
+      <div class="site-footer__columns">
+        <div class="site-footer__column">
+          <h2 class="site-footer__heading">Connect</h2>
+          <ul class="site-footer__list">
+            <li>
+              <a class="site-footer__link" href="mailto:hello@kesshocoffee.example">hello@kesshocoffee.example</a>
+            </li>
+            <li>
+              <p class="site-footer__address">12 Roastery Lane, Portland</p>
+            </li>
+          </ul>
+        </div>
+        <div class="site-footer__column">
+          <h2 class="site-footer__heading">Social</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="https://www.instagram.com/" rel="noopener noreferrer">Instagram</a></li>
+            <li><a class="site-footer__link" href="https://bsky.app/" rel="noopener noreferrer">Bluesky</a></li>
+            <li><a class="site-footer__link" href="https://www.youtube.com/" rel="noopener noreferrer">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
